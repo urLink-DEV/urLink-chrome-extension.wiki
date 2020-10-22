@@ -18,7 +18,7 @@
 - `JSX` => function Name() {}
 
   ```js
-  const a = () => { // 🔴
+  const Name = () => { // 🔴
    return <Component/>  
   }
 
