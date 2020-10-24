@@ -2,11 +2,22 @@
 
 - `배열` => ~Arr
 - `객체` => ~Obj
-- `Event function` => handle~
+- `Event function` => handle~, Allow-Function
+
+  ```js
+  function Component() { 
+   function handleName() {}  // 🔴
+  }
+
+  function Component() {
+    const handleName() => {} // ✅ 
+  } 
+  ```
+
 - `Currying function` => Allow function 활용
 
   ```js
-  function a() { 
+  function Component() { 
    return function () { }  // 🔴
   }
 
@@ -17,12 +28,13 @@
 - `저장된 값 수정` => set~
 - `JSX` => function Name() {}
 
+
   ```js
-  const Name = () => { // 🔴
+  const ComponentParent = () => { // 🔴
    return <Component/>  
   }
 
-  function Name() { // ✅
+  function ComponentParent () { // ✅
     return <Component/>
   }  
   ```
